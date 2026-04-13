@@ -1,0 +1,1121 @@
+phase:
+  Copper:
+    lattice: cF
+    mechanical:
+      output: [F, P, F_e, F_p, L_p,O]
+      elastic: {type: Hooke, C_11: 168400000000.0, C_12: 121400000000.0, C_44: 75400000000.0}
+      plastic:
+        type: phenopowerlaw
+        N_sl: [12]
+        n_sl: [20]
+        a_sl: [2.25]
+        g0_sl: [1.0]
+        dot_gamma_0_sl: [0.001]
+        h_0_sl-sl: [400.0e6]
+        xi_0_sl: [50000000.0]
+        xi_inf_sl: [300000000.0]
+        tau_0_sl: [20.0e6]
+        tau_sat_sl: [180.0e6]
+        h_sl-sl: [1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4,
+          1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4,
+          1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0]
+  Unknown Phase Type:
+    lattice: cF
+    mechanical:
+      output: [F, P, F_e, F_p, L_p,O]
+      elastic: {type: Hooke, C_11: 168400000000.0, C_12: 121400000000.0, C_44: 75400000000.0}
+      plastic:
+        type: phenopowerlaw
+        N_sl: [12]
+        n_sl: [20]
+        a_sl: [2.25]
+        g0_sl: [1.0]
+        dot_gamma_0_sl: [0.001]
+        h_0_sl-sl: [400.0e6]
+        xi_0_sl: [50000000.0]
+        xi_inf_sl: [300000000.0]
+        tau_0_sl: [20.0e6]
+        tau_sat_sl: [180.0e6]
+        h_sl-sl: [1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4,
+          1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4,
+          1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.4, 1.0]
+homogenization:
+  direct:
+    N_constituents: 1
+    mechanical: {type: pass}
+material:
+- constituents:
+  - phase: Unknown Phase Type
+    O: [1.0, 0.0, 0.0, 0.0]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9139145406356938, -0.17999798635349196, -0.3041948827398561, 0.19956555473884258]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5663873230688689, 0.8031675821826917, -0.1788613682251409, -0.046215215614779516]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.23662506186600082, 0.9040975479673052, 0.15798454214121013, 0.3188370873986425]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.58347369066079, 0.2649431542693995, -0.3210216469150019, 0.6973583580372703]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4227197581374331, -0.08925733207080805, 0.8781427005637574, -0.20544228434872597]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.49181706487246996, 0.002147219666765646, -0.07352632942148664, 0.8675858706950766]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.48757757397778, 0.6153408047780393, -0.5204564158083386, -0.3357810634520581]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2129954647338862, -0.8094422859559026, 0.4235656320889882, 0.3464509677029848]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6847478528135315, 0.2736928592939302, 0.5669036583800947, 0.3671959135856989]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.37023827373496127, -0.511958560290053, -0.7402011415586289, -0.230052870538045]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.65668412459336, -0.6801015953219037, -0.19527044376111888, 0.2609544679460184]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7380836839252706, 0.05479491473756938, -0.1530265803733831, 0.6548380399315791]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5450255067918454, 0.32260937415271584, -0.3337129422258336, 0.6982163424369717]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.20796241004930655, -0.8521266341892308, 0.25342666437992617, 0.4079298482497708]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6186928096747017, -0.2273995589945375, 0.26282346226268716, -0.704579644547135]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2221861987807528, 0.8021123031611591, -0.5273644632206403, 0.1706923229699174]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.29527996434546083, -0.33026891099184935, -0.8788009858339277, -0.17731614812452345]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.19806317241527305, 0.09996399851684132, -0.3774060449706759, -0.8990788930638485]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.16044632540793494, -0.7288427784336974, 0.06059681407080307, 0.6628523267761892]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.1608755690360475, 0.3555376770104514, -0.3373913629383667, -0.8566674265594153]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.46759024976465996, 0.8374484055952546, -0.01662826910732321, 0.282423488678763]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7937539584563768, -0.5928221894251917, -0.012203024797453286, -0.13552708712927944]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.11479865344883312, -0.2871515342799007, -0.04137302193852692, -0.9500808063437066]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.06887008329215957, 0.476463653202614, 0.5809537061344276, -0.6563018285307631]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7218589603157693, -0.38785736064986864, 0.5724692423300605, -0.0276636184835006]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7218589603157693, -0.38785736064986864, 0.5724692423300605, -0.0276636184835006]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.10702802908228848, -0.693896470867271, -0.3838847048703011, 0.5997376276967697]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.11972872769092936, 0.3661137758765572, 0.27425749042193187, 0.8811404904022885]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5839905627534517, -0.6513454331512122, -0.08293885119259042, -0.47731048206677784]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.45331514518360333, 0.5636754294059751, -0.6904876825594126, 0.0014661735538140526]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7218589603157693, -0.38785736064986864, 0.5724692423300605, -0.0276636184835006]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.476286070130047, -0.8419537660547457, -0.24201864219828859, 0.07544807522265379]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2431312486244066, 0.5626303636700152, -0.4028403692595731, 0.6797454720067609]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9040330113338856, -0.16102416434466943, 0.1146279221733025, 0.379019751957492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.27865568019757037, 0.6380696329091881, -0.3674991118440753, 0.6165732383477078]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.09160375559236453, 0.054586150908805475, 0.5152244904002197, -0.8503956894188549]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6158447932468142, 0.7245948969268076, 0.26290339986728234, -0.1630313721853611]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.36157310066025183, -0.5001643451197795, -0.4710213540463651, -0.6302693113123646]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.58347369066079, 0.2649431542693995, -0.3210216469150019, 0.6973583580372703]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4429221592044115, 0.1941369377258544, 0.7075105279123881, 0.5153248132869827]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.01783812744455781, -0.7610573086507327, -0.6421533811380199, -0.0900700241566754]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6058619594230852, -0.4971419658034381, 0.4803477360610683, 0.3937603388129884]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.3320602186187274, 0.7057819628742655, 0.4518030276248525, -0.4329917508697464]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.17983754248410738, -0.38392991030032897, 0.8134258279641766, 0.39823950669270874]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.1608755690360475, 0.3555376770104514, -0.3373913629383667, -0.8566674265594153]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6186928096747017, -0.2273995589945375, 0.26282346226268716, -0.704579644547135]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.30153267773309134, -0.5440818906396894, -0.7160849150870937, -0.3166628095020992]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6158447932468142, 0.7245948969268076, 0.26290339986728234, -0.1630313721853611]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.14080919932617866, 0.8009177309778365, -0.5788164221397358, 0.0606226612067602]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.36157310066025183, -0.5001643451197795, -0.4710213540463651, -0.6302693113123646]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4522596771506402, 0.3592650216543561, -0.2692926081587892, 0.7706304690513675]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9048284743783652, -0.29820056045757176, -0.11348271588448142, 0.281928237132062]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.20796241004930655, -0.8521266341892308, 0.25342666437992617, 0.4079298482497708]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.36157310066025183, -0.5001643451197795, -0.4710213540463651, -0.6302693113123646]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7223299268560742, 0.45430640743399536, -0.5114185853696607, -0.10147017035075077]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.43828933854371616, -0.6780004712714772, 0.5403849079748833, 0.23706954234473773]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7218589603157693, -0.38785736064986864, 0.5724692423300605, -0.0276636184835006]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2431312486244066, 0.5626303636700152, -0.4028403692595731, 0.6797454720067609]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.1608755690360475, 0.3555376770104514, -0.3373913629383667, -0.8566674265594153]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7218589603157693, -0.38785736064986864, 0.5724692423300605, -0.0276636184835006]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9040330113338856, -0.16102416434466943, 0.1146279221733025, 0.379019751957492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.10766856291193583, 0.1543560316670545, 0.970519556927448, 0.1505771751289949]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.344127467262602, 0.7518465408792101, 0.4056838347544318, -0.38951725438333507]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4488599399570726, 0.3525370364551509, 0.26274515781606406, -0.7779507531157511]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.26563618494214364, 0.6528574579339307, -0.39473698757147646, 0.5894041631278365]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7380836839252706, 0.05479491473756938, -0.1530265803733831, 0.6548380399315791]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5078746455944089, 0.2673658844689148, -0.4523857278962336, 0.6825877096610393]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.68308792083552, 0.3567106866057034, 0.34902383870387765, -0.5332267233422417]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6850533169691885, -0.6486675314318888, -0.26994859104695085, 0.1925101160129982]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.58347369066079, 0.2649431542693995, -0.3210216469150019, 0.6973583580372703]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.72168442768824, -0.055095045095820035, 0.5315049273570268, 0.44004390125689574]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4906161266763926, -0.5946040083913194, 0.3928932112883752, 0.5013749235587455]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.09911943288546429, 0.4204351803919706, 0.5715456080980157, -0.6976712800288576]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.10597813809476038, -0.07524942607448387, -0.06026807887761662, 0.9896837458450201]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7823226394439297, -0.622642318718863, 0.004733551848839203, -0.01629184583696665]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.8759291206029951, -0.1512883660337585, -0.0152938807113706, 0.45784943288736923]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5645461436419417, 0.004215894359421111, -0.7467631443737399, -0.35158879979147123]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6186928096747017, -0.2273995589945375, 0.26282346226268716, -0.704579644547135]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.34672774030767156, 0.7018416482452777, -0.37471670376168564, -0.49677516726529797]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.3515111926118144, -0.787767920442713, 0.5049713546285973, -0.02941965320228445]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.8739959662724271, -0.47627988088437645, -0.07012140522507712, -0.06611742987708347]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.776352425764915, -0.613565919639803, 0.026773178856855616, -0.14176378296092965]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.39768137323016445, 0.05045238234564752, -0.774779509315885, 0.4888975295965971]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.025062644643185205, -0.483085635483121, -0.4263937406936344, -0.7643222556818873]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7274269295173043, 0.3250572030153986, -0.43900883809222363, 0.41528197295060687]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7380836839252706, 0.05479491473756938, -0.1530265803733831, 0.6548380399315791]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.02776445376437397, -0.7243896075187234, 0.5600000522833226, -0.40110942779834]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.37720687031046773, -0.1818333848544563, 0.6835548564614331, 0.5978330497312295]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5505989930315947, 0.24665061035692154, -0.3671252047843832, 0.7079712630433361]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9040330113338856, -0.16102416434466943, 0.1146279221733025, 0.379019751957492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2341643079667688, 0.03860807033999293, 0.5458314586637508, 0.803582299775243]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.26563618494214364, 0.6528574579339307, -0.39473698757147646, 0.5894041631278365]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5784777638434573, -0.5208769703133802, -0.6246694044698385, 0.061957999121375874]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6058619594230852, -0.4971419658034381, 0.4803477360610683, 0.3937603388129884]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.28479004894033766, 0.4149430902064045, -0.11695752936506872, 0.8561762647021575]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.3320602186187274, 0.7057819628742655, 0.4518030276248525, -0.4329917508697464]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6573879718000181, -0.2970355864308908, 0.06815449357365688, 0.6891776838610154]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.29134865862670056, 0.16878599481947104, -0.9412555614855816, -0.025791763058895512]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.65668412459336, -0.6801015953219037, -0.19527044376111888, 0.2609544679460184]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.11059243267791623, 0.2367271695414891, -0.8597529515179335, -0.438810236197217]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2987789224339139, 0.8712546432111715, 0.17097440551400073, 0.3498774854879025]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5450255067918454, 0.32260937415271584, -0.3337129422258336, 0.6982163424369717]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7764935687279333, 0.35613867887108247, -9.16179759452111e-05, -0.5198297516901712]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.37720698945015785, 0.717175275428233, -0.02369266201120141, -0.5855024928992272]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2596932335092901, 0.8578795918552088, 0.3611396723940877, 0.2572550628674208]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.3320602186187274, 0.7057819628742655, 0.4518030276248525, -0.4329917508697464]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.8549523139629758, 0.38336985219988734, -0.09810702982962433, 0.33534923284778667]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7005872660761958, 0.6977438579645033, -0.044585049026807745, 0.1426294664084867]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.65668412459336, -0.6801015953219037, -0.19527044376111888, 0.2609544679460184]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5652593661970322, -0.5388147208587742, -0.6224567929135588, 0.0520392781289067]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.3099791529806837, 0.4834313120229228, -0.6045967895243466, -0.5519690329810417]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7483194924478801, 0.07502762594726298, -0.09664967498040246, 0.6519567722582895]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.38305435903440777, -0.48326980062036734, -0.4358518886534726, -0.6555553287025364]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.20796241004930655, -0.8521266341892308, 0.25342666437992617, 0.4079298482497708]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.8027708081420128, -0.2788256025999034, -0.5267958902243105, -0.017360961165687236]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7005872660761958, 0.6977438579645033, -0.044585049026807745, 0.1426294664084867]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.58347369066079, 0.2649431542693995, -0.3210216469150019, 0.6973583580372703]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7937539584563768, -0.5928221894251917, -0.012203024797453286, -0.13552708712927944]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5839905627534517, -0.6513454331512122, -0.08293885119259042, -0.47731048206677784]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.19806317241527305, 0.09996399851684132, -0.3774060449706759, -0.8990788930638485]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.39888077544628536, 0.6724460485875839, -0.13743688453073408, 0.6081295433448375]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.32123895815991843, -0.8601328831273958, 0.3325491196344935, 0.2153788247567693]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6080371597381669, 0.07808028588566004, -0.04188465535825401, -0.7889486402669548]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6186928096747017, -0.2273995589945375, 0.26282346226268716, -0.704579644547135]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4403937112352291, -0.8537711035564032, -0.25720349079941857, 0.1047599453853268]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5839905627534517, -0.6513454331512122, -0.08293885119259042, -0.47731048206677784]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.03191084468912996, 0.519922890547277, 0.5928193087641812, -0.6141882065234964]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.8549523139629758, 0.38336985219988734, -0.09810702982962433, 0.33534923284778667]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.24423867611766628, -0.012677950621474653, 0.45273676155784986, -0.8574474697556929]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7025953437311407, 0.3040384971520194, 0.2871408992587282, -0.5757347298797862]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7045495034854856, -0.23831665178523015, 0.12869176785529113, 0.6559371917390512]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.49730636144094137, -0.02906157768250097, 0.6240500237250992, 0.6019994812802406]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.34672774030767156, 0.7018416482452777, -0.37471670376168564, -0.49677516726529797]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2563158239279529, 0.3784683472514135, -0.14950891929972662, 0.8767616503832418]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.8415823630843241, -0.24531972493764123, -0.2419503674471051, 0.41595357721040915]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.58347369066079, 0.2649431542693995, -0.3210216469150019, 0.6973583580372703]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5908585696026027, 0.29259946780424795, -0.24994108055985692, 0.7090847328891015]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.29527996434546083, -0.33026891099184935, -0.8788009858339277, -0.17731614812452345]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7764935687279333, 0.35613867887108247, -9.16179759452111e-05, -0.5198297516901712]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.48757757397778, 0.6153408047780393, -0.5204564158083386, -0.3357810634520581]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6994621306390102, -0.3495774013943675, -0.6218514545566379, -0.04300158952981905]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9040330113338856, -0.16102416434466943, 0.1146279221733025, 0.379019751957492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4429221592044115, 0.1941369377258544, 0.7075105279123881, 0.5153248132869827]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.49949864519727094, -0.49473300790560565, -0.09556612258400299, 0.7047038176063913]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5914614483098244, -0.4624444243476838, 0.04239564539947822, -0.6591821590456964]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5415516192407791, -0.5026204217646238, -0.5649480007356156, 0.3673258931625606]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.36157310066025183, -0.5001643451197795, -0.4710213540463651, -0.6302693113123646]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4429221592044115, 0.1941369377258544, 0.7075105279123881, 0.5153248132869827]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.65668412459336, -0.6801015953219037, -0.19527044376111888, 0.2609544679460184]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5362421060052076, -0.5088012246884048, -0.5384444523222792, 0.40452847769475986]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5202483339510966, -0.37884651396382746, 0.7277444977763913, 0.23707580187516353]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2431312486244066, 0.5626303636700152, -0.4028403692595731, 0.6797454720067609]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7377556168179558, 0.5110704893392992, 0.3932639143350515, 0.19966746971382252]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9040330113338856, -0.16102416434466943, 0.1146279221733025, 0.379019751957492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.58347369066079, 0.2649431542693995, -0.3210216469150019, 0.6973583580372703]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.03725943021628733, 0.6370148897733054, -0.10262700226174531, 0.7630802470735492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9564714473544783, 0.09513454924411595, 0.25971735093341997, 0.0930520583322858]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.39057042947082643, -0.8298935492542885, -0.3589021459818351, -0.17297596983028496]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.20796241004930655, -0.8521266341892308, 0.25342666437992617, 0.4079298482497708]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.892040511805034, 0.28404355435465356, -0.17344432802859233, 0.3057777781378141]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.08451299862954299, 0.9158693619984215, -0.05294418618000416, 0.3888930160918095]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6186928096747017, -0.2273995589945375, 0.26282346226268716, -0.704579644547135]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.36157310066025183, -0.5001643451197795, -0.4710213540463651, -0.6302693113123646]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5660570237927602, -0.5082852256879175, -0.5715416762908463, -0.3075153450234879]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6058619594230852, -0.4971419658034381, 0.4803477360610683, 0.3937603388129884]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6551402446156784, 0.32856850532694043, 0.4508904863725328, -0.5094426037257486]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5316644095271486, 0.29579747617917723, -0.43438613746648436, 0.6641878441413438]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.2431312486244066, 0.5626303636700152, -0.4028403692595731, 0.6797454720067609]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.29527996434546083, -0.33026891099184935, -0.8788009858339277, -0.17731614812452345]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7224170063075415, 0.5571389963628852, -0.36461827858608825, -0.18644923880328465]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.776352425764915, -0.613565919639803, 0.026773178856855616, -0.14176378296092965]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.24423867611766628, -0.012677950621474653, 0.45273676155784986, -0.8574474697556929]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4429561300193145, -0.8373445560256175, -0.3182151589100755, 0.03718970304276624]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.1482492604408793, 0.9141158305346659, -0.3743356442645121, 0.04782499950572812]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.29134865862670056, 0.16878599481947104, -0.9412555614855816, -0.025791763058895512]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.776352425764915, -0.613565919639803, 0.026773178856855616, -0.14176378296092965]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9048284743783652, -0.29820056045757176, -0.11348271588448142, 0.281928237132062]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6771848242329213, -0.2391425007642718, -0.5904649002539504, 0.36821567012408657]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.3286117211764915, -0.40765777654013635, -0.7790590984380982, 0.34481356567367494]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7045495034854856, -0.23831665178523015, 0.12869176785529113, 0.6559371917390512]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4429221592044115, 0.1941369377258544, 0.7075105279123881, 0.5153248132869827]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.29598296703343735, 0.8746927956681988, -0.14735780052593225, -0.35439000417110134]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7218589603157693, -0.38785736064986864, 0.5724692423300605, -0.0276636184835006]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.17795333009049213, -0.6868834520647702, -0.33069198465869853, -0.6222270862569228]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.020765437062217885, -0.3153846074807881, 0.9418279096446404, -0.1142870710194793]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6564031839355595, -0.08491962045242371, 0.589272861278095, -0.4633368247210697]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9040330113338856, -0.16102416434466943, 0.1146279221733025, 0.379019751957492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.12712704864272467, 0.9366853006812874, -0.3146976111182307, 0.08616713147990522]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.07902811504754953, -0.1764885767268262, 0.915199991074036, -0.3535750495369474]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.005872140090037196, -0.9324257871054795, 0.17824284659187786, 0.3142883344165263]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6058619594230852, -0.4971419658034381, 0.4803477360610683, 0.3937603388129884]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.30153267773309134, -0.5440818906396894, -0.7160849150870937, -0.3166628095020992]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9048284743783652, -0.29820056045757176, -0.11348271588448142, 0.281928237132062]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.12712704864272467, 0.9366853006812874, -0.3146976111182307, 0.08616713147990522]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7828791363583884, 0.2123907960668665, 0.4249391766443067, -0.40176747473344004]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.1830773429727105, 0.5347888851211293, -0.5716905357924661, -0.5946877047041373]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.39768137323016445, 0.05045238234564752, -0.774779509315885, 0.4888975295965971]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7667044997087603, -0.6055934252481564, 0.07317770076037251, -0.20016452616278063]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.3708279407112637, -0.46842811568078985, 0.8018997131920745, 0.004311474232412158]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9574648275584378, 0.1357530060559404, -0.1486343742041719, -0.20673666375416097]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.15596006561088724, -0.019194644154901786, 0.9583887456592902, -0.23832548282554009]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.12712704864272467, 0.9366853006812874, -0.3146976111182307, 0.08616713147990522]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.26563618494214364, 0.6528574579339307, -0.39473698757147646, 0.5894041631278365]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.09261616376907923, -0.9537612786903612, -0.28306520676029484, -0.04044450767876407]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.32483725917594447, 0.18341441560935887, 0.8100570121635281, 0.45237986719397155]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.5403958982253729, 0.5767884965094857, 0.3607113991329416, 0.49515107796618507]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.4429221592044115, 0.1941369377258544, 0.7075105279123881, 0.5153248132869827]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6937860318366551, 0.46558567463467837, -0.528136430546475, -0.15153492116653414]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.7218589603157693, -0.38785736064986864, 0.5724692423300605, -0.0276636184835006]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.6186928096747017, -0.2273995589945375, 0.26282346226268716, -0.704579644547135]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.9040330113338856, -0.16102416434466943, 0.1146279221733025, 0.379019751957492]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.30957161114079973, 0.8277154603725287, -0.29746759432550984, -0.3613385733106503]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.03191084468912996, 0.519922890547277, 0.5928193087641812, -0.6141882065234964]
+    v: 1.0
+  homogenization: direct
+- constituents:
+  - phase: Copper
+    O: [0.8811144969590787, -0.03819545732192109, -0.40981545556344157, -0.23287258891902204]
+    v: 1.0
+  homogenization: direct

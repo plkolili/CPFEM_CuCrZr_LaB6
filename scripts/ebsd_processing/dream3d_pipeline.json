@@ -1,0 +1,425 @@
+{
+    "00": {
+        "CellAttributeMatrixName": "EBSDScanCellData",
+        "CellEnsembleAttributeMatrixName": "EBSDScanCellEnsembleData",
+        "DataContainerName": "EBSDScanDataContainer",
+        "DegreesToRadians": 1,
+        "EdaxHexagonalAlignment": 1,
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Import Oxford Instr. EBSD Data (.ctf)",
+        "Filter_Name": "ReadCtfData",
+        "Filter_Uuid": "{d1df969c-0428-53c3-b61d-99ea2bb6da28}",
+        "InputFile": "C:\\Users\\gyli_\\Downloads\\Individual Knowledge Repository\\100 Projects\\CPFEMCuLaB6\\Dream3DExercise\\yangzhou\\jiarelashen\\400-44\\400-44.ctf"
+    },
+    "01": {
+        "DestinationArrayName": "Mask",
+        "FilterVersion": "1.2.828",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Threshold Objects",
+        "Filter_Name": "MultiThresholdObjects",
+        "Filter_Uuid": "{014b7300-cf36-5ede-a751-5faf9b119dae}",
+        "SelectedThresholds": [
+            {
+                "Attribute Array Name": "Error",
+                "Attribute Matrix Name": "EBSDScanCellData",
+                "Comparison Operator": 2,
+                "Comparison Value": 0,
+                "Data Container Name": "EBSDScanDataContainer"
+            }
+        ]
+    },
+    "02": {
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Convert Orientation Representation",
+        "Filter_Name": "ConvertOrientations",
+        "Filter_Uuid": "{e5629880-98c4-5656-82b8-c9fe2b9744de}",
+        "InputOrientationArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "EulerAngles",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "InputType": 0,
+        "OutputOrientationArrayName": "Quats",
+        "OutputType": 2
+    },
+    "03": {
+        "CellPhasesArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CrystalStructuresArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellEnsembleData",
+            "Data Array Name": "CrystalStructures",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Neighbor Orientation Comparison (Bad Data)",
+        "Filter_Name": "BadDataNeighborOrientationCheck",
+        "Filter_Uuid": "{f4a7c2df-e9b0-5da9-b745-a862666d6c99}",
+        "GoodVoxelsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Mask",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "MisorientationTolerance": 5,
+        "NumberOfNeighbors": 4,
+        "QuatsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Quats",
+            "Data Container Name": "EBSDScanDataContainer"
+        }
+    },
+    "04": {
+        "ActiveArrayName": "Active",
+        "CellFeatureAttributeMatrixName": "CellFeatureData",
+        "CellPhasesArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CrystalStructuresArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellEnsembleData",
+            "Data Array Name": "CrystalStructures",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeatureIdsArrayName": "FeatureIds",
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Segment Features (Misorientation)",
+        "Filter_Name": "EBSDSegmentFeatures",
+        "Filter_Uuid": "{7861c691-b821-537b-bd25-dc195578e0ea}",
+        "GoodVoxelsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Mask",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "MisorientationTolerance": 5,
+        "QuatsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Quats",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "UseGoodVoxels": 1
+    },
+    "05": {
+        "CellPhasesArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeaturePhasesArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Find Feature Phases",
+        "Filter_Name": "FindFeaturePhases",
+        "Filter_Uuid": "{6334ce16-cea5-5643-83b5-9573805873fa}"
+    },
+    "06": {
+        "AvgEulerAnglesArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "EulerAngles",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "AvgQuatsArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "AvgQuats",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CellPhasesArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CrystalStructuresArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellEnsembleData",
+            "Data Array Name": "CrystalStructures",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Find Feature Average Orientations",
+        "Filter_Name": "FindAvgOrientations",
+        "Filter_Uuid": "{bf7036d8-25bd-540e-b6de-3a5ab0e42c5f}",
+        "QuatsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Quats",
+            "Data Container Name": "EBSDScanDataContainer"
+        }
+    },
+    "07": {
+        "BoundaryCellsArrayName": "BoundaryCells",
+        "CellFeatureAttributeMatrixPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Find Feature Neighbors",
+        "Filter_Name": "FindNeighbors",
+        "Filter_Uuid": "{97cf66f8-7a9b-5ec2-83eb-f8c4c8a17bac}",
+        "NeighborListArrayName": "NeighborList",
+        "NumNeighborsArrayName": "NumNeighbors",
+        "SharedSurfaceAreaListArrayName": "SharedSurfaceAreaList",
+        "StoreBoundaryCells": 0,
+        "StoreSurfaceFeatures": 0,
+        "SurfaceFeaturesArrayName": "SurfaceFeatures"
+    },
+    "08": {
+        "EquivalentDiametersArrayName": "EquivalentDiameters",
+        "FeatureAttributeMatrixName": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Find Feature Sizes",
+        "Filter_Name": "FindSizes",
+        "Filter_Uuid": "{656f144c-a120-5c3b-bee5-06deab438588}",
+        "NumElementsArrayName": "NumElements",
+        "SaveElementSizes": 0,
+        "VolumesArrayName": "Volumes"
+    },
+    "09": {
+        "ApplyToSinglePhase": 0,
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeaturePhasesArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "ImageDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Minimum Size",
+        "Filter_Name": "MinSize",
+        "Filter_Uuid": "{53ac1638-8934-57b8-b8e5-4b91cdda23ec}",
+        "IgnoredDataArrayPaths": [
+        ],
+        "MinAllowedFeatureSize": 10,
+        "NumCellsArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "NumElements",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "PhaseNumber": 0
+    },
+    "10": {
+        "BoundaryCellsArrayName": "BoundaryCells",
+        "CellFeatureAttributeMatrixPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Find Feature Neighbors",
+        "Filter_Name": "FindNeighbors",
+        "Filter_Uuid": "{97cf66f8-7a9b-5ec2-83eb-f8c4c8a17bac}",
+        "NeighborListArrayName": "NeighborLists",
+        "NumNeighborsArrayName": "NumNeighbors2",
+        "SharedSurfaceAreaListArrayName": "SharedSurfaceAreaList2",
+        "StoreBoundaryCells": 0,
+        "StoreSurfaceFeatures": 0,
+        "SurfaceFeaturesArrayName": "SurfaceFeatures"
+    },
+    "11": {
+        "ApplyToSinglePhase": 0,
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FeaturePhasesArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "ImageDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Minimum Number of Neighbors",
+        "Filter_Name": "MinNeighbors",
+        "Filter_Uuid": "{dab5de3c-5f81-5bb5-8490-73521e1183ea}",
+        "IgnoredDataArrayPaths": [
+        ],
+        "MinNumNeighbors": 1,
+        "NumNeighborsArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "NumNeighbors2",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "PhaseNumber": 0
+    },
+    "12": {
+        "CellPhasesArrayPath": {
+            "Attribute Matrix Name": "CellData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "ImageDataContainer"
+        },
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Fill Bad Data",
+        "Filter_Name": "FillBadData",
+        "Filter_Uuid": "{30ae0a1e-3d94-5dab-b279-c5727ab5d7ff}",
+        "IgnoredDataArrayPaths": [
+        ],
+        "MinAllowedDefectSize": 1,
+        "StoreAsNewPhase": 0
+    },
+    "13": {
+        "Direction": 1,
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Erode/Dilate Bad Data",
+        "Filter_Name": "ErodeDilateBadData",
+        "Filter_Uuid": "{3adfe077-c3c9-5cd0-ad74-cf5f8ff3d254}",
+        "IgnoredDataArrayPaths": [
+        ],
+        "NumIterations": 2,
+        "XDirOn": 1,
+        "YDirOn": 1,
+        "ZDirOn": 1
+    },
+    "14": {
+        "Direction": 1,
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Erode/Dilate Bad Data",
+        "Filter_Name": "ErodeDilateBadData",
+        "Filter_Uuid": "{3adfe077-c3c9-5cd0-ad74-cf5f8ff3d254}",
+        "IgnoredDataArrayPaths": [
+        ],
+        "NumIterations": 2,
+        "XDirOn": 1,
+        "YDirOn": 1,
+        "ZDirOn": 1
+    },
+    "15": {
+        "CellEulerAnglesArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "EulerAngles",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CellIPFColorsArrayName": "IPFColor1",
+        "CellPhasesArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CrystalStructuresArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellEnsembleData",
+            "Data Array Name": "CrystalStructures",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "6.5.171",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Generate IPF Colors",
+        "Filter_Name": "GenerateIPFColors",
+        "Filter_Uuid": "{a50e6532-8075-5de5-ab63-945feb0de7f7}",
+        "GoodVoxelsArrayPath": {
+            "Attribute Matrix Name": "CellFeatureData",
+            "Data Array Name": "Active",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "ReferenceDir": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+        },
+        "UseGoodVoxels": 1
+    },
+    "16": {
+        "FilterVersion": "1.2.828",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Write DREAM.3D Data File",
+        "Filter_Name": "DataContainerWriter",
+        "Filter_Uuid": "{3fcd4c43-9d75-5b86-aad4-4441bc914f37}",
+        "OutputFile": "C:\\Users\\gyli_\\Downloads\\Individual Knowledge Repository\\100 Projects\\CPFEMCuLaB6\\Damask\\DAMASKTest\\yangzhou404\\Cu-Reconstruction.dream3d",
+        "WriteTimeSeries": 0,
+        "WriteXdmfFile": 1
+    },
+    "17": {
+        "CellEulerAnglesArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "EulerAngles",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CellPhasesArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "Phases",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "CompressGeomFile": 1,
+        "DataFormat": 0,
+        "FeatureIdsArrayPath": {
+            "Attribute Matrix Name": "EBSDScanCellData",
+            "Data Array Name": "FeatureIds",
+            "Data Container Name": "EBSDScanDataContainer"
+        },
+        "FilterVersion": "1.0.118",
+        "Filter_Enabled": true,
+        "Filter_Human_Label": "Export DAMASK Files",
+        "Filter_Name": "ExportDAMASKFiles",
+        "Filter_Uuid": "{7c58e612-d7d6-5ec7-806b-cce0c1c211a3}",
+        "GeometryFileName": "sem",
+        "HomogenizationIndex": 1,
+        "OutputPath": "C:\\Users\\gyli_\\Downloads\\Individual Knowledge Repository\\100 Projects\\CPFEMCuLaB6\\Damask\\DAMASKTest\\yangzhou404"
+    },
+    "PipelineBuilder": {
+        "Name": "Oxford_EBSD_lgy",
+        "Number_Filters": 18,
+        "Version": 6
+    }
+}
